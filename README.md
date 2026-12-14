@@ -1,2 +1,12 @@
-# ALIEN-IDM-DRUMMER
-ONE MORE DRUMMER
+☢
+
+## ONE MORE DRUM MACHINE ##
+
+**more dsp drums**
+
+- design by AI & zombie - 
+  ______________________
+/   more apps incoming  / 
+
+// stay tuned! //
+
